@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <section class="services-section">
+    <div class="section-header">
+      <span class="eyebrow">What We Do</span>
+      <h1 class="section-title">Our <em>Services</em></h1>
+      <p class="section-sub">Crafting digital excellence across every dimension — from web to AI.</p>
+    </div>
+
+    <div class="tabs-wrapper" id="servicesUI">
+
+      <div class="tab-nav" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="web" aria-controls="panel-web">
+          <span class="tab-icon">&#9670;</span>
+          <span class="tab-label">Web Dev</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="mobile" aria-controls="panel-mobile">
+          <span class="tab-icon">&#9670;</span>
+          <span class="tab-label">Mobile Apps</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="ai" aria-controls="panel-ai">
+          <span class="tab-icon">&#9670;</span>
+          <span class="tab-label">AI Solutions</span>
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="python" aria-controls="panel-python">
+          <span class="tab-icon">&#9670;</span>
+          <span class="tab-label">Python Auto</span>
+        </button>
+        <div class="tab-indicator"></div>
+      </div>
+
+      <div class="tab-panels">
+
+        <div class="tab-panel active" id="panel-web" role="tabpanel" data-tab="web">
+          <div class="panel-inner">
+            <div class="panel-visual">
+              <div class="visual-block">
+                <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="10" y="30" width="160" height="120" rx="8" stroke="currentColor" stroke-width="2"/>
+                  <line x1="10" y1="54" x2="170" y2="54" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="28" cy="42" r="5" fill="currentColor" opacity="0.4"/>
+                  <circle cx="44" cy="42" r="5" fill="currentColor" opacity="0.4"/>
+                  <circle cx="60" cy="42" r="5" fill="currentColor" opacity="0.4"/>
+                  <rect x="24" y="66" width="60" height="6" rx="3" fill="currentColor" opacity="0.6"/>
+                  <rect x="24" y="80" width="100" height="4" rx="2" fill="currentColor" opacity="0.3"/>
+                  <rect x="24" y="92" width="80" height="4" rx="2" fill="currentColor" opacity="0.3"/>
+                  <rect x="24" y="110" width="44" height="18" rx="4" fill="currentColor" opacity="0.5"/>
+                  <rect x="100" y="66" width="56" height="56" rx="6" fill="currentColor" opacity="0.08" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="panel-content">
+              <h2 class="panel-title">Web Development</h2>
+              <p class="panel-desc">We build blazing-fast, pixel-perfect websites and web applications that drive results. From landing pages to complex SaaS platforms — we handle it all.</p>
+              <ul class="features-list">
+                <li>Custom responsive website design & development</li>
+                <li>React, Next.js, Vue.js frontend architecture</li>
+                <li>Node.js, Django, Laravel backend systems</li>
+                <li>RESTful API & GraphQL integration</li>
+                <li>Performance optimization & Core Web Vitals</li>
+                <li>E-commerce solutions (Shopify, WooCommerce)</li>
+              </ul>
+              <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-mobile" role="tabpanel" data-tab="mobile">
+          <div class="panel-inner">
+            <div class="panel-visual">
+              <div class="visual-block">
+                <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="55" y="10" width="70" height="130" rx="12" stroke="currentColor" stroke-width="2"/>
+                  <rect x="67" y="22" width="46" height="80" rx="4" fill="currentColor" opacity="0.07"/>
+                  <line x1="75" y1="152" x2="105" y2="152" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="68" y="30" width="28" height="5" rx="2.5" fill="currentColor" opacity="0.5"/>
+                  <rect x="68" y="42" width="44" height="3" rx="1.5" fill="currentColor" opacity="0.25"/>
+                  <rect x="68" y="52" width="36" height="3" rx="1.5" fill="currentColor" opacity="0.25"/>
+                  <rect x="68" y="70" width="20" height="20" rx="4" fill="currentColor" opacity="0.3"/>
+                  <rect x="92" y="70" width="20" height="20" rx="4" fill="currentColor" opacity="0.3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="panel-content">
+              <h2 class="panel-title">Mobile App Development</h2>
+              <p class="panel-desc">Native and cross-platform mobile applications that users love. We engineer smooth, scalable apps for iOS and Android with exceptional UX at every touch.</p>
+              <ul class="features-list">
+                <li>React Native & Flutter cross-platform apps</li>
+                <li>Native iOS (Swift) & Android (Kotlin) development</li>
+                <li>UI/UX design with human-centered principles</li>
+                <li>Push notifications & real-time features</li>
+                <li>App Store & Play Store deployment</li>
+                <li>Post-launch maintenance & scaling</li>
+              </ul>
+              <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-ai" role="tabpanel" data-tab="ai">
+          <div class="panel-inner">
+            <div class="panel-visual">
+              <div class="visual-block">
+                <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="90" cy="90" r="30" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="90" cy="90" r="8" fill="currentColor" opacity="0.5"/>
+                  <circle cx="90" cy="30" r="8" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.15"/>
+                  <circle cx="90" cy="150" r="8" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.15"/>
+                  <circle cx="30" cy="90" r="8" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.15"/>
+                  <circle cx="150" cy="90" r="8" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.15"/>
+                  <line x1="90" y1="60" x2="90" y2="38" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+                  <line x1="90" y1="120" x2="90" y2="142" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+                  <line x1="60" y1="90" x2="38" y2="90" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+                  <line x1="120" y1="90" x2="142" y2="90" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/>
+                  <line x1="69" y1="69" x2="52" y2="52" stroke="currentColor" stroke-width="1" opacity="0.3" stroke-dasharray="3 2"/>
+                  <line x1="111" y1="69" x2="128" y2="52" stroke="currentColor" stroke-width="1" opacity="0.3" stroke-dasharray="3 2"/>
+                  <circle cx="46" cy="46" r="6" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.1"/>
+                  <circle cx="134" cy="46" r="6" stroke="currentColor" stroke-width="1.5" fill="currentColor" opacity="0.1"/>
+                </svg>
+              </div>
+            </div>
+            <div class="panel-content">
+              <h2 class="panel-title">AI Solutions</h2>
+              <p class="panel-desc">Harness the power of artificial intelligence to supercharge your business. We integrate cutting-edge AI models into practical, revenue-generating products.</p>
+              <ul class="features-list">
+                <li>LLM integration (GPT-4, Claude, Gemini)</li>
+                <li>Custom AI chatbots & virtual assistants</li>
+                <li>Computer vision & image recognition</li>
+                <li>Predictive analytics & ML pipelines</li>
+                <li>RAG systems & vector database setup</li>
+                <li>AI-powered content & workflow automation</li>
+              </ul>
+              <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-python" role="tabpanel" data-tab="python">
+          <div class="panel-inner">
+            <div class="panel-visual">
+              <div class="visual-block">
+                <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="20" y="30" width="140" height="100" rx="6" stroke="currentColor" stroke-width="2"/>
+                  <rect x="20" y="30" width="140" height="22" rx="6" fill="currentColor" opacity="0.1"/>
+                  <circle cx="36" cy="41" r="4" fill="currentColor" opacity="0.4"/>
+                  <circle cx="50" cy="41" r="4" fill="currentColor" opacity="0.4"/>
+                  <circle cx="64" cy="41" r="4" fill="currentColor" opacity="0.4"/>
+                  <rect x="34" y="64" width="24" height="4" rx="2" fill="currentColor" opacity="0.7"/>
+                  <rect x="62" y="64" width="40" height="4" rx="2" fill="currentColor" opacity="0.35"/>
+                  <rect x="34" y="78" width="16" height="4" rx="2" fill="currentColor" opacity="0.5"/>
+                  <rect x="54" y="78" width="60" height="4" rx="2" fill="currentColor" opacity="0.2"/>
+                  <rect x="34" y="92" width="20" height="4" rx="2" fill="currentColor" opacity="0.6"/>
+                  <rect x="58" y="92" width="48" height="4" rx="2" fill="currentColor" opacity="0.25"/>
+                  <rect x="34" y="106" width="28" height="4" rx="2" fill="currentColor" opacity="0.4"/>
+                  <rect x="66" y="106" width="36" height="4" rx="2" fill="currentColor" opacity="0.15"/>
+                  <line x1="90" y1="148" x2="90" y2="132" stroke="currentColor" stroke-width="2"/>
+                  <polygon points="90,160 80,148 100,148" fill="currentColor" opacity="0.5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="panel-content">
+              <h2 class="panel-title">Python Automation</h2>
+              <p class="panel-desc">Stop doing repetitive tasks manually. Our Python automation solutions save hundreds of hours — from data pipelines to browser automation and everything in between.</p>
+              <ul class="features-list">
+                <li>Web scraping & data extraction (Scrapy, Playwright)</li>
+                <li>Task scheduling & workflow automation</li>
+                <li>Data processing, cleaning & transformation</li>
+                <li>API integration & third-party connectors</li>
+                <li>Report generation & email automation</li>
+                <li>Custom bots (Discord, Telegram, Slack)</li>
+              </ul>
+              <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="accordion-wrapper" id="servicesAccordion">
+
+      <div class="accordion-item active" data-tab="web">
+        <button class="accordion-header" aria-expanded="true">
+          <span class="acc-icon">&#9670;</span>
+          <span class="acc-title">Web Development</span>
+          <span class="acc-arrow">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p class="panel-desc">We build blazing-fast, pixel-perfect websites and web applications that drive results. From landing pages to complex SaaS platforms — we handle it all.</p>
+            <ul class="features-list">
+              <li>Custom responsive website design & development</li>
+              <li>React, Next.js, Vue.js frontend architecture</li>
+              <li>Node.js, Django, Laravel backend systems</li>
+              <li>RESTful API & GraphQL integration</li>
+              <li>Performance optimization & Core Web Vitals</li>
+              <li>E-commerce solutions (Shopify, WooCommerce)</li>
+            </ul>
+            <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item" data-tab="mobile">
+        <button class="accordion-header" aria-expanded="false">
+          <span class="acc-icon">&#9670;</span>
+          <span class="acc-title">Mobile App Development</span>
+          <span class="acc-arrow">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p class="panel-desc">Native and cross-platform mobile applications that users love. We engineer smooth, scalable apps for iOS and Android with exceptional UX at every touch.</p>
+            <ul class="features-list">
+              <li>React Native & Flutter cross-platform apps</li>
+              <li>Native iOS (Swift) & Android (Kotlin) development</li>
+              <li>UI/UX design with human-centered principles</li>
+              <li>Push notifications & real-time features</li>
+              <li>App Store & Play Store deployment</li>
+              <li>Post-launch maintenance & scaling</li>
+            </ul>
+            <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item" data-tab="ai">
+        <button class="accordion-header" aria-expanded="false">
+          <span class="acc-icon">&#9670;</span>
+          <span class="acc-title">AI Solutions</span>
+          <span class="acc-arrow">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p class="panel-desc">Harness the power of artificial intelligence to supercharge your business. We integrate cutting-edge AI models into practical, revenue-generating products.</p>
+            <ul class="features-list">
+              <li>LLM integration (GPT-4, Claude, Gemini)</li>
+              <li>Custom AI chatbots & virtual assistants</li>
+              <li>Computer vision & image recognition</li>
+              <li>Predictive analytics & ML pipelines</li>
+              <li>RAG systems & vector database setup</li>
+              <li>AI-powered content & workflow automation</li>
+            </ul>
+            <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item" data-tab="python">
+        <button class="accordion-header" aria-expanded="false">
+          <span class="acc-icon">&#9670;</span>
+          <span class="acc-title">Python Automation</span>
+          <span class="acc-arrow">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-content">
+            <p class="panel-desc">Stop doing repetitive tasks manually. Our Python automation solutions save hundreds of hours — from data pipelines to browser automation and everything in between.</p>
+            <ul class="features-list">
+              <li>Web scraping & data extraction (Scrapy, Playwright)</li>
+              <li>Task scheduling & workflow automation</li>
+              <li>Data processing, cleaning & transformation</li>
+              <li>API integration & third-party connectors</li>
+              <li>Report generation & email automation</li>
+              <li>Custom bots (Discord, Telegram, Slack)</li>
+            </ul>
+            <a href="#" class="cta-link">Start a Project <span>&#8594;</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
